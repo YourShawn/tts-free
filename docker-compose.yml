@@ -1,0 +1,10 @@
+services:
+  tts-free:
+    build: .
+    container_name: tts-free
+    ports:
+      - "8100:8100"
+    environment:
+      - PORT=8100
+      - EDGE_PYTHON=/opt/venv/bin/python
+    restart: unless-stopped
